@@ -1,0 +1,6 @@
+﻿__pycache__/
+*.py[cod]
+schedules.json
+delivery_log.jsonl
+chrome_wa_profile/
+*.tmp
